@@ -1,0 +1,4 @@
+import http from 'node:http'; import { readFile } from 'node:fs/promises'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), TUR = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2' };
+export const sunucu = http.createServer(async (i, y) => { const p = decodeURIComponent(new URL(i.url, 'http://x').pathname), t = path.join(KOK, p === '/' ? 'index.html' : p); try { if (t !== path.join(KOK, 'index.html') && !t.startsWith(path.join(KOK, 'src') + path.sep)) throw 0; const b = await readFile(t); y.writeHead(200, { 'content-type': TUR[path.extname(t)] ?? 'text/plain' }); y.end(b); } catch { y.writeHead(404); y.end(); } });
+if (process.argv[1] === fileURLToPath(import.meta.url)) sunucu.listen(4190, '127.0.0.1', () => console.log('Tuval: http://localhost:4190'));
