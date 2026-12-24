@@ -1,0 +1,12 @@
+{ "simdi": "2026-12-24T10:00", "vakalar": [
+ { "niyet": "15 Ocak saat 9 final için geri sayım", "beklenen": { "tur": "geri_sayim", "baslik": "Final sınavı", "hedef": "2027-01-15T09:00" } },
+ { "niyet": "Yılbaşına kaç gün kaldı", "beklenen": { "tur": "geri_sayim", "baslik": "Yılbaşı", "hedef": "2027-01-01T00:00" } },
+ { "niyet": "Bugünkü yapılacaklarım: rapor yaz, markete git, spor", "beklenen": { "tur": "yapilacak", "baslik": "Bugün yapılacaklar", "maddeler": ["rapor yaz", "markete git", "spor"] } },
+ { "niyet": "İstanbul hava durumu", "beklenen": { "tur": "hava", "sehir": "İstanbul" } },
+ { "niyet": "Samsun'da hava nasıl", "beklenen": { "tur": "hava", "sehir": "Samsun" } },
+ { "niyet": "Not: Anahtarı komşuya bırak", "beklenen": { "tur": "not", "metin": "Anahtarı komşuya bırak" } },
+ { "niyet": "New York saati göster", "beklenen": { "tur": "saat", "baslik": "New York", "dilim": "America/New_York" } },
+ { "niyet": "https://github.com/Sponys41 ekle", "beklenen": { "tur": "baglanti", "baslik": "github.com", "adres": "https://github.com/Sponys41" } },
+ { "niyet": "Günde 8 bardak su için sayaç", "beklenen": { "tur": "sayac", "baslik": "İçilen su", "birim": "bardak", "hedef": 8 } },
+ { "niyet": "Uyku grafiği: Pzt 7, Sal 6,5, Çar 8", "beklenen": { "tur": "grafik", "baslik": "Uyku", "veri": [{ "ad": "Pzt", "deger": 7 }, { "ad": "Sal", "deger": 6.5 }, { "ad": "Çar", "deger": 8 }] } }
+] }
