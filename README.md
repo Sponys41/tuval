@@ -3,7 +3,7 @@
 Boş başlar, yazdıkça sana özel bir sayfaya dönüşür. YZM301 bonus ödev, 2. kısım.
 
 - **Canlı link:** https://sponys41.github.io/tuval/
-- **Demo videosu:** _(eklenecek)_
+- **Demo videosu:** https://youtu.be/akzo4oJBLD4
 
 | Boş tuval | Dolu tuval |
 |---|---|
